@@ -8,6 +8,8 @@
   <b>Never forgets.</b> Persistent memory for Claude Code, Cursor and Codex coding agents.
 </p>
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></a>
   <a href="#"><img src="https://img.shields.io/badge/python-3.9+-informational" alt="Python 3.9+"></a>
